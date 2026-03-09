@@ -1,0 +1,6 @@
+[submodule "lh_race_planner"]
+	path = lh_race_planner
+	url = git@github.com:sherhan/lh_race_planner.git
+[submodule "rubygems.org"]
+	path = rubygems.org
+	url = git@github.com:rubygems/rubygems.org.git
